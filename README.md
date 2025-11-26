@@ -1,10 +1,7 @@
-![alt text](thumbnail.png)
-
-[https://youtu.be/Myo5kizoSk0](https://youtu.be/Myo5kizoSk0)
 
 ## Overview
 
-Hi 🤙 In this video, you'll learn how to build a multimodal AI model using PyTorch. The model will accept a video as its input, and predict its sentiment and emotion. When training the model, you'll build features like text, video, and audio encoding, multimodal fusion, and emotion and sentiment classification. After training and deploying the model, you'll build a SaaS around your trained model, where users can run inference on their videos through your API. You'll set up invocation of the deployed model with SageMaker Endpoints, and manage the monthly quotas users have. The SaaS will be built with technologies such as Next.js, React, Tailwind, and Auth.js and is based off of the T3 Stack. You'll be able to build along with me from start to finish.
+Hi 🤙 I built a multimodal AI system using PyTorch that takes a video as input and predicts its sentiment and emotion. I implemented text, audio, and video encoders, performed multimodal fusion, and trained end-to-end emotion and sentiment classifiers. After deploying the model on SageMaker Endpoints, I developed a complete SaaS platform around it with API access, user authentication, quota tracking, and a modern T3-Stack UI (Next.js, React, Tailwind, Auth.js). This project was created fully from scratch to production.
 
 Features:
 
@@ -33,7 +30,8 @@ Follow these steps to install and set up the SaaS project:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/ai-video-sentiment-saas.git
+git clone https://github.com/vishald018/VibeSense.git
+
 cd ai-video-sentiment-saas
 ```
 
